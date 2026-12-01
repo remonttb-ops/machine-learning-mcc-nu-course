@@ -1,25 +1,42 @@
-# Machine Learning - MCC NU Course
+# Machine Learning - NUMCC Course
 
-Repository for the NUMCC Machine Learning track assignments.
+Coursework and practical assignments for the **Nile University Campus Club (NUMCC)** Machine Learning track by **Remon Saeed**.
 
-## Session 2 - Data Cleaning (Netflix Dataset)
+## Sessions Overview
 
-- `NUMCC_Session_02_Netflix_Data_Cleaning.ipynb` - Completed Jupyter notebook with code, outputs, plots, and conclusion.
-- `clean_netflix.py` - Standalone Python script with the core data cleaning steps.
-- `netflix_titles.csv` - Raw Netflix Movies and TV Shows dataset (`8,807 x 12`).
-- `netflix_titles_cleaned.csv` - Cleaned dataset exported after validation (`8,796 x 13`).
+| Session | Topic | Dataset | Key Result | Notebook |
+|---|---|---|---|---|
+| Session 02 | Data Cleaning & Preprocessing | Netflix Movies & TV Shows (`8,807 x 12`) | Cleaned to `8,796 x 13` (0 nulls, 0 duplicates) | [View Notebook](session-02-data-cleaning/NUMCC_Session_02_Netflix_Data_Cleaning.ipynb) |
+| Session 04 | Multiple Linear Regression | Medical Insurance Costs (`1,338 x 7`) | Test `MAE: 9620.93`, `R²: 0.137` | [View Notebook](session-04-linear-regression/NUMCC_S04_Task.ipynb) |
+| Session 05 | Logistic Regression & Naive Bayes | Diabetes Risk Classification (`442 x 10`) | `Accuracy: 0.742`, `F1: 0.753`, Recall `0.795 -> 0.841` at `0.35` | [View Notebook](session-05-logistic-naive-bayes/NUMCC_Session_05_Diabetes_Risk_Classification.ipynb) |
 
-### Run locally
+## Repository Structure
 
-```bash
-python3 clean_netflix.py
+```text
+machine-learning-mcc-nu-course/
+├── .gitignore
+├── README.md
+├── requirements.txt
+├── session-02-data-cleaning/
+│   ├── README.md
+│   ├── NUMCC_Session_02_Netflix_Data_Cleaning.ipynb
+│   ├── clean_netflix.py
+│   ├── netflix_titles.csv
+│   └── netflix_titles_cleaned.csv
+├── session-04-linear-regression/
+│   ├── README.md
+│   ├── NUMCC_S04_Task.ipynb
+│   └── insurance.csv
+└── session-05-logistic-naive-bayes/
+    ├── README.md
+    └── NUMCC_Session_05_Diabetes_Risk_Classification.ipynb
 ```
 
-## Session 4 - Multiple Linear Regression (Medical Insurance Costs)
+## Getting Started
 
-- `session-04-linear-regression/NUMCC_S04_Task.ipynb` - Completed assignment notebook (EDA, scatter plots, 80/20 train-test split, `LinearRegression` on `age`, `bmi`, `children`, MAE & R² evaluation).
-- `session-04-linear-regression/insurance.csv` - Medical Cost Personal Dataset (`1,338 x 7`).
-
-## Session 5 - Logistic Regression & Naive Bayes (Diabetes Risk Classification)
-
-- `session-05-logistic-naive-bayes/NUMCC_Session_05_Diabetes_Risk_Classification.ipynb` - Binary classification (`high_risk` > 140) on Scikit-Learn's Diabetes dataset (`442 x 10`) comparing `LogisticRegression` and `GaussianNB`, confusion matrices, metrics table, and threshold tuning (`0.50` vs `0.35`).
+```bash
+git clone https://github.com/remonttb-ops/machine-learning-mcc-nu-course.git
+cd machine-learning-mcc-nu-course
+pip install -r requirements.txt
+jupyter notebook
+```
