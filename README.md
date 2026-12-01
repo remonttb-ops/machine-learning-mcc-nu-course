@@ -14,3 +14,8 @@ Repository for the NUMCC Machine Learning track assignments.
 ```bash
 python3 clean_netflix.py
 ```
+
+## Session 4 - Multiple Linear Regression (Medical Insurance Costs)
+
+- `session-04-linear-regression/NUMCC_S04_Task.ipynb` - Completed assignment notebook (EDA, scatter plots, 80/20 train-test split, `LinearRegression` on `age`, `bmi`, `children`, MAE & R² evaluation).
+- `session-04-linear-regression/insurance.csv` - Medical Cost Personal Dataset (`1,338 x 7`).
